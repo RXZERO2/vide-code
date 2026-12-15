@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="th" data-theme="space">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>รชต ใยอ่อน (Rachata Yaion) — CV / Resume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Prompt:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Full-Screen Space Accretion & Planets Canvas -->
+  <canvas id="space-canvas" aria-hidden="true"></canvas>
+
+  <div class="app-shell">
+    <!-- Top Brutalist Control Bar -->
+    <header class="topbar">
+      <div class="topbar-brand">
+        <span class="sys-id">CV // RACHATA_YAION</span>
+        <span class="status-pill">
+          <span class="status-dot" aria-hidden="true"></span>
+          ONLINE // READY FOR INTERNSHIP
+        </span>
+      </div>
+      <div class="topbar-actions">
+        <button id="theme-toggle" class="btn-brutal" type="button" aria-label="Toggle color theme">
+          <span id="theme-toggle-icon">☀</span>
+          <span id="theme-toggle-label">Minimal Light Mode</span>
+        </button>
+        <button id="print-btn" class="btn-brutal btn-accent" type="button">
+          <span>⎙</span>
+          <span>Print / Save as PDF</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main 2-Column Layout -->
+    <main class="cv-grid">
+      <!-- LEFT COLUMN: Profile + 3D Core + Education -->
+      <aside class="col-left">
+        <div class="tilt-stage">
+          <section class="brutal-card tilt-card" data-tilt>
+            <div class="card-header">
+              <span class="section-tag">01 // PROFILE</span>
+              <span class="section-index">ID: CS-RMUTT</span>
+            </div>
+
+            <h1 class="profile-name">
+              รชต ใยอ่อน
+              <span class="profile-name-en">Rachata Yaion</span>
+            </h1>
+
+            <p class="profile-role">
+              3rd-Year Computer Science Student | Aspiring Software Developer
+            </p>
+
+            <!-- Interactive 3D Wireframe Object -->
+            <div class="poly-box" id="poly-box">
+              <div class="poly-box-header">
+                <span>3D CORE // ICOSAHEDRON</span>
+                <span id="poly-angles">RX:0° RY:0°</span>
+              </div>
+              <canvas id="wireframe-canvas" aria-label="Interactive 3D Wireframe Polyhedron"></canvas>
+              <div class="poly-box-footer">
+                <span>AUTO-SPIN ACTIVE</span>
+                <span>DRAG TO ROTATE</span>
+              </div>
+            </div>
+
+            <!-- Contact Info (Strictly Email & GitHub only) -->
+            <div class="contact-list">
+              <a class="contact-item" href="mailto:---@example.com">
+                <span class="contact-label">EMAIL</span>
+                <span class="contact-val">---@example.com</span>
+              </a>
+              <a class="contact-item" href="https://github.com/---" target="_blank" rel="noopener noreferrer">
+                <span class="contact-label">GITHUB</span>
+                <span class="contact-val">github.com/---</span>
+              </a>
+            </div>
+          </section>
+        </div>
+
+        <div class="tilt-stage">
+          <section class="brutal-card tilt-card" data-tilt>
+            <div class="card-header">
+              <span class="section-tag">02 // EDUCATION</span>
+              <span class="section-index">B.SC.</span>
+            </div>
+            <p class="edu-degree">
+              ปริญญาตรี สาขาวิทยาการคอมพิวเตอร์ คณะวิทยาศาสตร์และเทคโนโลยี มหาวิทยาลัยเทคโนโลยีราชมงคลธัญบุรี
+            </p>
+            <div class="edu-meta">
+              <span class="meta-chip">Computer Science</span>
+              <span class="meta-chip">Year 3</span>
+              <span class="meta-chip">RMUTT</span>
+            </div>
+          </section>
+        </div>
+      </aside>
+
+      <!-- RIGHT COLUMN: Skills + Projects -->
+      <div class="col-right">
+        <!-- Skills Section -->
+        <div class="tilt-stage">
+          <section class="brutal-card tilt-card" data-tilt>
+            <div class="card-header">
+              <span class="section-tag">03 // TECHNICAL SKILLS</span>
+              <span class="section-index">POWER METRICS</span>
+            </div>
+
+            <div class="skills-groups">
+              <!-- Languages -->
+              <div class="skill-group">
+                <h2 class="skill-group-title">Languages</h2>
+                <div class="skill-item">
+                  <div class="skill-row">
+                    <span class="skill-name">Python</span>
+                    <span class="skill-pct">90%</span>
+                  </div>
+                  <div class="skill-track">
+                    <div class="skill-fill" data-level="90" style="--target-width: 90%"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-row">
+                    <span class="skill-name">PHP</span>
+                    <span class="skill-pct">82%</span>
+                  </div>
+                  <div class="skill-track">
+                    <div class="skill-fill" data-level="82" style="--target-width: 82%"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-row">
+                    <span class="skill-name">Java</span>
+                    <span class="skill-pct">78%</span>
+                  </div>
+                  <div class="skill-track">
+                    <div class="skill-fill" data-level="78" style="--target-width: 78%"></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- AI & Computer Vision -->
+              <div class="skill-group">
+                <h2 class="skill-group-title">AI &amp; Computer Vision</h2>
+                <div class="skill-item">
+                  <div class="skill-row">
+                    <span class="skill-name">OpenCV</span>
+                    <span class="skill-pct">86%</span>
+                  </div>
+                  <div class="skill-track">
+                    <div class="skill-fill" data-level="86" style="--target-width: 86%"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-row">
+                    <span class="skill-name">MediaPipe</span>
+                    <span class="skill-pct">80%</span>
+                  </div>
+                  <div class="skill-track">
+                    <div class="skill-fill" data-level="80" style="--target-width: 80%"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-row">
+                    <span class="skill-name">Machine Learning</span>
+                    <span class="skill-pct">84%</span>
+                  </div>
+                  <div class="skill-track">
+                    <div class="skill-fill" data-level="84" style="--target-width: 84%"></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Web & 3D/Game -->
+              <div class="skill-group">
+                <h2 class="skill-group-title">Web &amp; 3D/Game</h2>
+                <div class="skill-item">
+                  <div class="skill-row">
+                    <span class="skill-name">HTML/CSS</span>
+                    <span class="skill-pct">90%</span>
+                  </div>
+                  <div class="skill-track">
+                    <div class="skill-fill" data-level="90" style="--target-width: 90%"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-row">
+                    <span class="skill-name">Unity</span>
+                    <span class="skill-pct">82%</span>
+                  </div>
+                  <div class="skill-track">
+                    <div class="skill-fill" data-level="82" style="--target-width: 82%"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-row">
+                    <span class="skill-name">MySQL</span>
+                    <span class="skill-pct">84%</span>
+                  </div>
+                  <div class="skill-track">
+                    <div class="skill-fill" data-level="84" style="--target-width: 84%"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-row">
+                    <span class="skill-name">Three.js</span>
+                    <span class="skill-pct">78%</span>
+                  </div>
+                  <div class="skill-track">
+                    <div class="skill-fill" data-level="78" style="--target-width: 78%"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- Projects Filter Toolbar -->
+        <section class="projects-toolbar" aria-label="Project Filters">
+          <h2 class="projects-heading">
+            <span class="section-tag">04 // FEATURED PROJECTS</span>
+          </h2>
+          <div class="filter-group" role="group" aria-label="Filter projects by category">
+            <button class="filter-btn active" type="button" data-filter="all">All (3)</button>
+            <button class="filter-btn" type="button" data-filter="AI/CV">AI/CV</button>
+            <button class="filter-btn" type="button" data-filter="Web">Web</button>
+            <button class="filter-btn" type="button" data-filter="3D/Game">3D/Game</button>
+          </div>
+        </section>
+
+        <!-- Projects Grid -->
+        <section class="projects-grid" id="projects-grid">
+          <!-- Project 1 -->
+          <div class="project-stage" data-categories="AI/CV,3D/Game">
+            <article class="brutal-card project-card tilt-card" data-tilt>
+              <div class="project-top">
+                <div class="project-meta">
+                  <span class="project-num">PRJ // 01</span>
+                  <div class="project-cats">
+                    <span class="cat-badge">AI/CV</span>
+                    <span class="cat-badge">3D/Game</span>
+                  </div>
+                </div>
+                <h3 class="project-title">Bob AI</h3>
+                <p class="project-desc">
+                  แอปพลิเคชันผู้ช่วย AI บนเดสก์ท็อปและจัดห้องเสมือน
+                </p>
+              </div>
+              <div class="tech-stack">
+                <span class="tech-pill">Unity</span>
+                <span class="tech-pill">Blender</span>
+                <span class="tech-pill">Gemini API</span>
+                <span class="tech-pill">C#</span>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="project-stage" data-categories="AI/CV,Web">
+            <article class="brutal-card project-card tilt-card" data-tilt>
+              <div class="project-top">
+                <div class="project-meta">
+                  <span class="project-num">PRJ // 02</span>
+                  <div class="project-cats">
+                    <span class="cat-badge">AI/CV</span>
+                    <span class="cat-badge">Web</span>
+                  </div>
+                </div>
+                <h3 class="project-title">Coffee Bean Roast Classification</h3>
+                <p class="project-desc">
+                  ระบบคัดแยกระดับการคั่วเมล็ดกาแฟด้วย Computer Vision
+                </p>
+              </div>
+              <div class="tech-stack">
+                <span class="tech-pill">Python</span>
+                <span class="tech-pill">Streamlit</span>
+                <span class="tech-pill">OpenCV</span>
+                <span class="tech-pill">Machine Learning</span>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="project-stage" data-categories="Web,3D/Game">
+            <article class="brutal-card project-card tilt-card" data-tilt>
+              <div class="project-top">
+                <div class="project-meta">
+                  <span class="project-num">PRJ // 03</span>
+                  <div class="project-cats">
+                    <span class="cat-badge">Web</span>
+                    <span class="cat-badge">3D/Game</span>
+                  </div>
+                </div>
+                <h3 class="project-title">PC Hardware E-Commerce</h3>
+                <p class="project-desc">
+                  เว็บขายอุปกรณ์คอมพิวเตอร์พร้อมโมเดล 3D แบบ Interactive
+                </p>
+              </div>
+              <div class="tech-stack">
+                <span class="tech-pill">PHP</span>
+                <span class="tech-pill">MySQL</span>
+                <span class="tech-pill">Three.js</span>
+                <span class="tech-pill">JavaScript</span>
+                <span class="tech-pill">HTML/CSS</span>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
